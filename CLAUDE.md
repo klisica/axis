@@ -29,3 +29,17 @@ No test runner, linter, or type checker is set up. `nuxt typecheck` needs `vue-t
 - Nuxt 4 layout: client code goes in `app/`, while `server/`, `shared/`, and `public/` sit at the repo root. `~`/`@` resolve to `app/`, and `~~`/`@@` to the repo root.
 - `app/app.vue` has no `<NuxtPage />`, so files added under `app/pages/` will not render until it replaces `<NuxtWelcome />`.
 - The root `tsconfig.json` only references configs generated in `.nuxt/`. Change TypeScript options through `nuxt.config.ts`, and run `pnpm nuxt prepare` if types or auto-imports look stale.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in GitHub Issues on `klisica/axis`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
